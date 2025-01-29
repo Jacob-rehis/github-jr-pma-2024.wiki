@@ -8,26 +8,7 @@ Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Fir
 bash
 Zkopírovat
 Upravit
-`app/
- ┣ manifests/
- ┃ ┗ AndroidManifest.xml
- ┣ java/kotlin
- ┃ ┗ com.example.mycarschool2
- ┃   ┣ MainActivity.kt
- ┃   ┣ HomeFragment.kt
- ┃   ┣ ObjednatJizduFragment.kt
- ┃   ┣ TeoretickaHodinaFragment.kt
- ┃   ┣ PodatPrihlaskuFragment.kt
- ┃   ┗ ZobrazitUzivateleFragment.kt
- ┣ res/
- ┃ ┗ layout/
- ┃   ┣ activity_main.xml
- ┃   ┣ fragment_home.xml
- ┃   ┣ fragment_objednat_jizdu.xml
- ┃   ┣ fragment_teoreticka_hodina.xml
- ┃   ┣ fragment_podat_prihlasku.xml
- ┃   ┗ fragment_zobrazit_uzivatele.xml
- ┗ build.gradle`
+> app
 Knihovny a technologie
 Firebase Firestore pro ukládání a čtení dat (users, lessons).
 ConstraintLayout a ScrollView pro návrh rozvržení.
