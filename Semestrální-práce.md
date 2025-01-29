@@ -72,14 +72,14 @@ Najde všechna data v lessons pro daného uživatele a rozdělí je na teoretick
 User
 
 kotlin
-Zkopírovat
-Upravit
+kotlin```
 data class User(
     val id: Int = 0,
     val name: String = "",
     val last_name: String = "",
     val birthdate: String = ""
 )
+```
 Ukládá se v kolekci users.
 
 Lesson
