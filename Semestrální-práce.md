@@ -8,7 +8,7 @@ Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Fir
 bash
 Zkopírovat
 Upravit
-app/
+`app/
  ┣ manifests/
  ┃ ┗ AndroidManifest.xml
  ┣ java/kotlin
@@ -27,7 +27,7 @@ app/
  ┃   ┣ fragment_teoreticka_hodina.xml
  ┃   ┣ fragment_podat_prihlasku.xml
  ┃   ┗ fragment_zobrazit_uzivatele.xml
- ┗ build.gradle
+ ┗ build.gradle`
 Knihovny a technologie
 Firebase Firestore pro ukládání a čtení dat (users, lessons).
 ConstraintLayout a ScrollView pro návrh rozvržení.
