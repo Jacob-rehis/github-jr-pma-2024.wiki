@@ -42,32 +42,32 @@ Podat přihlášku (otevírá PodatPrihlaskuFragment)
 Zobrazit uživatele (otevírá ZobrazitUzivateleFragment)  
 Při startu aplikace zobrazuje HomeFragment.  
 ## 3.2 HomeFragment.kt
-Jednoduchá úvodní obrazovka (layout fragment_home.xml), zobrazuje základní informace či uvítací text.
-## 3.3 ObjednatJizduFragment.kt
-Umožňuje objednat praktickou jízdu.
-Kód (layout fragment_objednat_jizdu.xml):
-Spinner pro výběr auta (např. „Škoda Fabia“, „Audi A3“).
-Další Spinner pro výběr uživatele (načítá se z kolekce users ve Firestore). Ukládá se jen ID vybraného uživatele.
-CalendarView pro volbu data.
-TimePicker s časovým omezením (7:00–19:00).
-Tlačítko „Potvrdit jízdu“ uloží záznam do kolekce lessons s typem "practical".
+Jednoduchá úvodní obrazovka (layout fragment_home.xml), zobrazuje základní informace či uvítací text.  
+## 3.3 ObjednatJizduFragment.kt  
+Umožňuje objednat praktickou jízdu.  
+Kód (layout fragment_objednat_jizdu.xml):  
+Spinner pro výběr auta (např. „Škoda Fabia“, „Audi A3“).  
+Další Spinner pro výběr uživatele (načítá se z kolekce users ve Firestore). Ukládá se jen ID vybraného uživatele.  
+CalendarView pro volbu data.  
+TimePicker s časovým omezením (7:00–19:00).  
+Tlačítko „Potvrdit jízdu“ uloží záznam do kolekce lessons s typem "practical".  
 ## 3.4 TeoretickaHodinaFragment.kt
-Slouží pro plánování teoretických hodin.
-Layout fragment_teoreticka_hodina.xml obsahuje:
-DatePicker (dialog) vyvolaný tlačítkem – povoleno pouze úterý a čtvrtek.
-TimePicker (16:00–17:30).
-Spinner pro výběr uživatele (opět z users).
-Tlačítko „Přihlásit se“ uloží záznam do lessons s typem "teoretic".
+Slouží pro plánování teoretických hodin.  
+Layout fragment_teoreticka_hodina.xml obsahuje:  
+DatePicker (dialog) vyvolaný tlačítkem – povoleno pouze úterý a čtvrtek.  
+TimePicker (16:00–17:30).  
+Spinner pro výběr uživatele (opět z users).  
+Tlačítko „Přihlásit se“ uloží záznam do lessons s typem "teoretic".  
 ## 3.5 PodatPrihlaskuFragment.kt
-Formulář pro přidání nového žáka (layout fragment_podat_prihlasku.xml).
-EditText pro jméno, příjmení, datum narození.
-Po kliknutí na „Odeslat“ se hledá nejvyšší uživatelské ID v kolekci users a vytvoří se nový záznam o uživateli s dalším ID.
+Formulář pro přidání nového žáka (layout fragment_podat_prihlasku.xml).  
+EditText pro jméno, příjmení, datum narození.  
+Po kliknutí na „Odeslat“ se hledá nejvyšší uživatelské ID v kolekci users a vytvoří se nový záznam o uživateli s dalším ID.  
 ## 3.6 ZobrazitUzivateleFragment.kt
-Zobrazení existujících uživatelů a jejich hodin (layout fragment_zobrazit_uzivatele.xml):
-Spinner s uživateli (jméno + příjmení).
-Tlačítko „Načíst údaje“:
-Zobrazí detail uživatele (jméno, příjmení, narození).
-Najde všechna data v lessons pro daného uživatele a rozdělí je na teoretické a praktické.
+Zobrazení existujících uživatelů a jejich hodin (layout fragment_zobrazit_uzivatele.xml):  
+Spinner s uživateli (jméno + příjmení).  
+Tlačítko „Načíst údaje“:  
+Zobrazí detail uživatele (jméno, příjmení, narození).  
+Najde všechna data v lessons pro daného uživatele a rozdělí je na teoretické a praktické.  
 # 4) Datové modely
 
 kotlin
@@ -93,8 +93,8 @@ data class Lesson(
 Ukládá se do kolekce lessons. Pole user obsahuje ID uživatele (int).
 
 # 5) Firestore kolekce
-users
-Uchovává dokumenty s klíči id, name, last_name, birthdate.
-id je generované pořadové číslo.
-lessons
-Uchovává dokumenty s klíči user (odkaz na users.id), date, type (practical/teoretic), volitelně car.
+users  
+Uchovává dokumenty s klíči id, name, last_name, birthdate.  
+id je generované pořadové číslo.  
+lessons  
+Uchovává dokumenty s klíči user (odkaz na users.id), date, type (practical/teoretic), volitelně car.  
