@@ -44,13 +44,13 @@ Při startu aplikace zobrazuje HomeFragment.
 ## 3.2 HomeFragment.kt
 Jednoduchá úvodní obrazovka (layout fragment_home.xml), zobrazuje základní informace či uvítací text.
 ## 3.3 ObjednatJizduFragment.kt
-Umožňuje objednat praktickou jízdu.
-Kód (layout fragment_objednat_jizdu.xml):
-Spinner pro výběr auta (např. „Škoda Fabia“, „Audi A3“).
-Další Spinner pro výběr uživatele (načítá se z kolekce users ve Firestore). Ukládá se jen ID vybraného uživatele.
-CalendarView pro volbu data.
-TimePicker s časovým omezením (7:00–19:00).
-Tlačítko „Potvrdit jízdu“ uloží záznam do kolekce lessons s typem "practical".
+Umožňuje objednat praktickou jízdu.;
+Kód (layout fragment_objednat_jizdu.xml):;
+Spinner pro výběr auta (např. „Škoda Fabia“, „Audi A3“).;
+Další Spinner pro výběr uživatele (načítá se z kolekce users ve Firestore). Ukládá se jen ID vybraného uživatele.;
+CalendarView pro volbu data.;
+TimePicker s časovým omezením (7:00–19:00).;
+Tlačítko „Potvrdit jízdu“ uloží záznam do kolekce lessons s typem "practical".;
 ## 3.4 TeoretickaHodinaFragment.kt
 Slouží pro plánování teoretických hodin.
 Layout fragment_teoreticka_hodina.xml obsahuje:
