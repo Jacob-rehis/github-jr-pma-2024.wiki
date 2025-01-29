@@ -85,13 +85,13 @@ Ukládá se v kolekci users.
 Lesson
 
 kotlin
-Zkopírovat
-Upravit
+```kotlin
 data class Lesson(
     val date: String = "",
     val type: String = "" // "practical" nebo "teoretic"
     // volitelně např. "car", "user" (ID uživatele)
 )
+```
 Ukládá se do kolekce lessons. Pole user obsahuje ID uživatele (int).
 
 # 5) Firestore kolekce
