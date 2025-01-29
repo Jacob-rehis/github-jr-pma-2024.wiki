@@ -6,7 +6,7 @@ Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Fir
 
 # 2) Struktura projektu
 
-```app
+```app```
 Knihovny a technologie
 Firebase Firestore pro ukládání a čtení dat (users, lessons).
 ConstraintLayout a ScrollView pro návrh rozvržení.
