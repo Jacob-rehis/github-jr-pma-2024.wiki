@@ -6,7 +6,8 @@ Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Fir
 
 # 2) Struktura projektu
 
-``app/
+```bash 
+app/
  ┣ manifests/
  ┃ ┗ AndroidManifest.xml
  ┣ java/kotlin
@@ -25,7 +26,7 @@ Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Fir
  ┃   ┣ fragment_teoreticka_hodina.xml
  ┃   ┣ fragment_podat_prihlasku.xml
  ┃   ┗ fragment_zobrazit_uzivatele.xml
-┗ build.gradle``
+┗ build.gradle```
 Knihovny a technologie
 Firebase Firestore pro ukládání a čtení dat (users, lessons).
 ConstraintLayout a ScrollView pro návrh rozvržení.
