@@ -98,13 +98,3 @@ Uchovává dokumenty s klíči id, name, last_name, birthdate.
 id je generované pořadové číslo.
 lessons
 Uchovává dokumenty s klíči user (odkaz na users.id), date, type (practical/teoretic), volitelně car.
-# 6) Spuštění aplikace
-Projekt otevřete v Android Studiu.
-Zajistěte, že máte Firebase konfiguraci (google-services.json) a přidanou dependency pro Firestore.
-Spusťte aplikaci (např. na emulátoru).
-Na hlavní obrazovce uvidíte tlačítka:
-Objednat jízdu → Zadáte data praktické jízdy
-Teoretická hodina → Zadáte data teorie
-Podat přihlášku → Přidáte nového uživatele
-Zobrazit uživatele → Můžete si zobrazit údaje a naplánované hodiny
-V kolekci users a lessons na Firestore se objeví odpovídající záznamy.
