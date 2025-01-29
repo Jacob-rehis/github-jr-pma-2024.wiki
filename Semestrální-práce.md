@@ -69,7 +69,6 @@ Tlačítko „Načíst údaje“:
 Zobrazí detail uživatele (jméno, příjmení, narození).
 Najde všechna data v lessons pro daného uživatele a rozdělí je na teoretické a praktické.
 # 4) Datové modely
-User
 
 kotlin
 ```kotlin
@@ -82,7 +81,6 @@ data class User(
 ```
 Ukládá se v kolekci users.
 
-Lesson
 
 kotlin
 ```kotlin
