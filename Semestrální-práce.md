@@ -5,9 +5,7 @@ Aplikace slouží ke správě žáků v autoškole, umožňuje přidávat nové 
 Aplikace je vytvořena v Android Studiu pomocí Kotlinu, používá Firebase Firestore pro ukládání dat a je rozdělená na několik fragmentů, mezi kterými se přepíná z hlavní aktivity.
 
 # 2) Struktura projektu
-bash
-Zkopírovat
-Upravit
+
 > app
 Knihovny a technologie
 Firebase Firestore pro ukládání a čtení dat (users, lessons).
