@@ -1,4 +1,4 @@
-********Aplikace Autoškola
+****Aplikace Autoškola
 # 1) Úvod
 Aplikace slouží ke správě žáků v autoškole, umožňuje přidávat nové žáky (uživatele), objednávat praktické jízdy, plánovat teoretické hodiny a zobrazovat informace o již zapsaných uživatelích včetně jejich naplánovaných hodin.
 
