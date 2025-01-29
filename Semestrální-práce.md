@@ -72,7 +72,7 @@ Najde všechna data v lessons pro daného uživatele a rozdělí je na teoretick
 User
 
 kotlin
-kotlin```
+```kotlin
 data class User(
     val id: Int = 0,
     val name: String = "",
