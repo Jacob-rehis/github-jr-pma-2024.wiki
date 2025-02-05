@@ -1,9 +1,9 @@
 **Úvod**
-Tato aplikace uživatelům přináší vánoční atmosféru prostřednictvím:
+Tato aplikace uživatelům přináší vánoční atmosféru prostřednictvím:  
 
-Zajímavostí o Vánocích – tradice, zvyky, historie, jídla.
-Krátkého vědomostního kvízu – 5 otázek typu multiple choice, vyhodnocení výsledku, možnost opakování.
-Cílem je zábavným způsobem rozšířit znalosti o vánočních tradicích a navodit sváteční náladu.
+Zajímavostí o Vánocích – tradice, zvyky, historie, jídla.  
+Krátkého vědomostního kvízu – 5 otázek typu multiple choice, vyhodnocení výsledku, možnost opakování.  
+Cílem je zábavným způsobem rozšířit znalosti o vánočních tradicích a navodit sváteční náladu.  
 
 # Funkce aplikace
 **Hlavní obrazovka (MainActivity)**  
